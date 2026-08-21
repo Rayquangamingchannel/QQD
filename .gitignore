@@ -1,0 +1,14 @@
+# Local environment
+.env
+.env.*
+
+# PHP dependencies and runtime files
+/vendor/
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Editor and workspace noise
+.vscode/

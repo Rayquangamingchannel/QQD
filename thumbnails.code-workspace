@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "images/thumbnails"
+		},
+		{
+			"path": "images/icons"
+		},
+		{
+			"path": "images/gallery"
+		},
+		{
+			"path": "images/artwork"
+		},
+		{
+			"path": "images/backgrounds"
+		},
+		{
+			"path": "images/logo"
+		},
+		{
+			"path": "images/profile"
+		}
+	]
+}

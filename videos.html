@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="QQD games, music, art, and video creative showcase.">
+    <meta name="theme-color" content="#05070b">
+    <title>QQD | Videos and Creative Work</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="video-page" id="top">
+    <a class="skip-link" href="#video-main">Skip to video content</a>
+    <header class="video-hero">
+        <nav class="topbar" aria-label="Main navigation">
+            <a href="index.html#top" class="brand" aria-label="QQD Studio home"><img src="images/logo/qqd-logo.svg" alt="QQD Studio logo"></a>
+            <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="video-navigation" aria-label="Open navigation menu">☰</button>
+            <ul class="nav-links" id="video-navigation">
+                <li><a href="index.html#top">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#creative-showcase">Creative</a></li>
+                <li><a href="videos.html" aria-current="page">Videos</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <a href="index.html#contact" class="nav-cta">Start a project</a>
+        </nav>
+        <div class="video-hero-copy">
+            <span class="eyebrow">Featured creative work</span>
+            <h1>QQD in motion.</h1>
+            <p>Games, music, art, and video concepts shaped through the QQD visual language.</p>
+        </div>
+    </header>
+
+    <main id="video-main" class="video-main">
+        <section class="video-feature" aria-labelledby="featured-video-title">
+            <div class="video-section-heading"><span class="eyebrow">Featured</span><h2 id="featured-video-title">The QQD visual system</h2><p>A poster-led video frame ready for an approved QQD reel or studio film.</p></div>
+            <div class="video-frame video-frame--featured">
+                <video controls preload="metadata" poster="images/backgrounds/main-background.svg" aria-label="Featured QQD creative video">
+                </video>
+                <div class="video-poster-label">Featured QQD film</div>
+            </div>
+        </section>
+
+        <section class="video-section" aria-labelledby="trailers-title">
+            <div class="video-section-heading"><span class="eyebrow">Trailers</span><h2 id="trailers-title">Worlds in progress</h2></div>
+            <div class="video-card-grid">
+                <article class="video-card"><div class="video-frame"><video controls preload="metadata" poster="images/thumbnails/game-01.svg" aria-label="QQD game trailer"></video></div><h3>Game worlds</h3><p>Concept-led visual direction for interactive experiences.</p></article>
+                <article class="video-card"><div class="video-frame"><video controls preload="metadata" poster="images/thumbnails/project-01.svg" aria-label="QQD project trailer"></video></div><h3>Project studies</h3><p>Blueprints, systems, and ideas moving toward production.</p></article>
+                <article class="video-card"><div class="video-frame"><video controls preload="metadata" poster="images/artwork/artwork-03.svg" aria-label="QQD concept trailer"></video></div><h3>Concept motion</h3><p>Atmosphere and structure for future QQD work.</p></article>
+            </div>
+        </section>
+
+        <section class="video-section" aria-labelledby="creative-video-title">
+            <div class="video-section-heading"><span class="eyebrow">Games, music, art</span><h2 id="creative-video-title">Creative channels</h2></div>
+            <div class="video-card-grid video-card-grid--four">
+                <article class="video-card"><div class="video-frame"><video controls preload="metadata" poster="images/thumbnails/game-01.svg" aria-label="QQD gaming video"></video></div><h3>Gaming</h3></article>
+                <article class="video-card"><div class="video-frame"><video controls preload="metadata" poster="images/thumbnails/music-01.svg" aria-label="QQD music video"></video></div><h3>Music</h3></article>
+                <article class="video-card"><div class="video-frame"><video controls preload="metadata" poster="images/artwork/artwork-01.svg" aria-label="QQD artwork video"></video></div><h3>Artwork</h3></article>
+                <article class="video-card"><div class="video-frame"><video controls preload="metadata" poster="images/thumbnails/video-01.svg" aria-label="QQD short video"></video></div><h3>Shorts</h3></article>
+            </div>
+        </section>
+
+        <section class="video-section video-background-feature" aria-labelledby="motion-title">
+            <div class="video-frame video-frame--background"><video autoplay muted loop playsinline preload="metadata" poster="images/backgrounds/main-background.svg" aria-label="QQD atmospheric background video"></video><div class="video-background-copy"><span class="eyebrow">QQD</span><h2 id="motion-title">Built for motion.</h2><p>Visual systems with energy, rhythm, and purpose.</p></div></div>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-bottom">&copy; <span data-current-year>2026</span> QUANQUESTDYNASTY. <a href="index.html">Return to QQD Studio</a></div></footer>
+</body>
+</html>

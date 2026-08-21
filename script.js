@@ -254,10 +254,10 @@
       submit.textContent = 'Sending...';
       try {
         const response = await fetch(form.getAttribute('action') || 'submit_form.php', {
-          method: 'POST', body: new FormData(form), headers: { 'X-Requested-With': 'XMLHttpRequest' },
+          method: 'POST', body: new FormData(form), headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
         });
         const result = await response.json().catch(() => ({}));
-        if (!response.ok || result.success !== true) throw new Error(result.message || `Request failed with status ${response.status}`);
+        if (!response.ok || (result.success !== true && result.success !== 'true')) throw new Error(result.message || `Request failed with status ${response.status}`);
         status('Message Sent Successfully', 'success');
         form.reset();
         Object.values(fields).filter(Boolean).forEach((field) => setFieldState(field, false));
@@ -297,10 +297,10 @@
         const response = await fetch(form.action, {
           method: 'POST',
           body: new FormData(form),
-          headers: { 'X-Requested-With': 'XMLHttpRequest' },
+          headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
         });
         const result = await response.json().catch(() => ({}));
-        if (!response.ok || result.success !== true) throw new Error('Submission failed');
+        if (!response.ok || (result.success !== true && result.success !== 'true')) throw new Error('Submission failed');
         statusNode.className = 'form-status form-status--success';
         statusNode.setAttribute('role', 'status');
         statusNode.textContent = 'Thank you for sharing your feedback.';
